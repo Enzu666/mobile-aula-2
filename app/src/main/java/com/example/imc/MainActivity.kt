@@ -66,7 +66,6 @@ fun IMCScreen(modifier: Modifier = Modifier) {
         Box(modifier = Modifier.fillMaxSize()) {
             Column(modifier = Modifier.fillMaxWidth()) {
 
-                // -- header --
                 Column(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -91,7 +90,6 @@ fun IMCScreen(modifier: Modifier = Modifier) {
                     )
                 }
 
-                // -- formulário --
                 Card(
                     modifier = Modifier
                         .fillMaxWidth()
@@ -158,7 +156,6 @@ fun IMCScreen(modifier: Modifier = Modifier) {
                     }
                 }
 
-                // -- card resultado --
                 Card(
                     modifier = Modifier
                         .fillMaxWidth()
